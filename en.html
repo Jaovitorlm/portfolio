@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Vitor Lima — AI and software development</title>
+  <meta name="description" content="João Vitor Lima’s work in AI training and evaluation, software development and data analysis. Background, projects and contact details." />
+  <meta name="theme-color" content="#0b0e0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="alternate" hreflang="pt-BR" href="index.html" />
+  <link rel="alternate" hreflang="en" href="en.html" />
+  <noscript><style>.reveal,.split .ch,.line > span{opacity:1;transform:none}.egg-hint{display:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#sobre">Skip to content</a>
+  <div id="site-status" class="sr-only" role="status" aria-live="polite"></div>
+  <div class="cabuloso-intro" aria-hidden="true">
+    <div class="intro-orbit"></div>
+    <div class="intro-content"><span class="mono">the stars have been called</span><div class="intro-stars">✦ ✦ ✦ ✦ ✦</div><strong>THE GIANT<br>IS AWAKE<span>.</span></strong><p>CABULOSO MODE</p><small class="mono">the sky is blue. everything else is a detail.</small></div>
+  </div>
+  <button class="cabuloso-exit mono" type="button" hidden aria-label="Turn off Cabuloso mode">✦ CABULOSO <span>× exit</span></button>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" >jv<span>.</span></a>
+    <div class="nav-tools">
+    <nav aria-label="Main navigation">
+      <a href="#sobre">about</a>
+      <a href="#trajetoria">background</a>
+      <a href="#projetos">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contato" class="nav-cta">contact</a>
+    </nav>
+    <a class="language-switch mono" href="index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ler esta página em português"><img class="language-flag" src="assets/flag-br.svg" width="25" height="18" alt="" /> PT <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-sky" aria-hidden="true"><div class="sky-ring"></div><span class="sky-star s1">★</span><span class="sky-star s2">★</span><span class="sky-star s3">★</span><span class="sky-star s4">★</span><span class="sky-star s5">★</span><span class="sky-caption mono">SOUTHERN CROSS / 1921</span></div>
+      <div class="hero-inner">
+        <p class="eyebrow mono"><span class="dot"></span> Uberlândia, Brazil</p>
+        <h1 class="hero-title">
+          <span class="line"><span>João Vitor</span></span>
+          <span class="line"><span><em>Lima</em> Magalhães</span></span>
+        </h1>
+        <p class="hero-role">
+          <span class="mono">&gt;</span>
+          <span class="role" id="role">AI Trainer</span><span class="caret">_</span>
+        </p>
+        <p class="hero-sub">I have a degree in Agronomy, study Information Management at UFU and work in AI training. This is a collection of my experience and the projects I’ve been working on.</p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary magnetic" data-cursor="view">view projects</a>
+          <a href="#contato" class="btn btn-ghost magnetic" data-cursor="hi!">get in touch</a>
+        </div>
+      </div>
+      <p class="hero-hint mono">move your pointer over the field ↓</p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Tool calling</span><i>✦</i><span>Prompt engineering</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>C++</span><i>✦</i><span>LLM evaluation</span><i>✦</i><span>Data Science</span><i>✦</i><span>AI agents</span><i>✦</i><span>Quality Assurance</span><i>✦</i><span>React + TypeScript</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section about">
+      <div class="section-head">
+        <span class="mono idx">01</span>
+        <h2 class="split">About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="photo-wrap reveal">
+          <div class="photo-frame"><img loading="lazy" decoding="async" width="3000" height="4000" src="assets/joao-vitor.jpg" alt="João Vitor and his wife smiling together" /></div>
+        </div>
+        <div class="about-text">
+          <p class="lead reveal">Before moving into tech, I worked as an <mark>agronomist</mark>, doing farm inspections, sales work and laboratory work.</p>
+          <p class="reveal">In 2024, I started learning to code and enrolled in Information Management at the Federal University of Uberlândia (UFU). That year, I also began freelancing in AI training. Outlier, Stellar, Alignerr and Fleet are some of the main platforms I’ve worked with.</p>
+          <p class="reveal">My work involves creating tasks, evaluating model responses and reviewing code and tool use. I also work on personal and university projects, which you can find below.</p>
+          <div class="stats">
+            <div class="stat reveal"><strong>AI</strong><span>Main platforms: Fleet, Outlier, Stellar and Alignerr</span></div>
+            <div class="stat reveal"><strong>2024</strong><span>started working in AI training</span></div>
+            <div class="stat reveal"><strong>UFU</strong><span>Information Management · degree in progress</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="section journey">
+      <div class="section-head">
+        <span class="mono idx">02</span>
+        <h2 class="split">Background</h2>
+      </div>
+      <p class="section-intro reveal">Where I’ve worked, what I’ve studied and what I’m doing now.</p>
+
+      <div class="timeline">
+        <div class="timeline-line"><div class="timeline-fill"></div></div>
+
+        <article class="tl-item">
+          <div class="tl-dot">🌾</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2015 — 2021</span>
+            <h3>Agronomy · IFTM</h3>
+            <p>I studied Agronomy at the Federal Institute of Triângulo Mineiro.</p>
+            <div class="tags"><span>education</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🚜</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">Aug 2021 — Dec 2022</span>
+            <h3>Agronomist · GIRA (Santander Group)</h3>
+            <p>I inspected farms across five Brazilian states to support risk assessment in agribusiness operations. In Pará, I also worked on business prospecting and partner relationships.</p>
+            <div class="tags"><span>process management</span><span>data analysis</span><span>sales</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧪</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2023 — 2024</span>
+            <h3>Sementes Tormenta · Setrata</h3>
+            <p>I worked as a sales trainee at Sementes Tormenta in Catanduvas, Paraná, and as a junior laboratory assistant at Setrata in Uberlândia.</p>
+            <div class="tags"><span>sales</span><span>laboratory</span><span>agribusiness</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">💡</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2024</span>
+            <h3>Starting my studies in tech</h3>
+            <p>I studied programming fundamentals with C++ at Uberhub, enrolled in Information Management at UFU and started learning Java through <strong>1000DEVs</strong>, a program run by Mesttra, J&amp;J MedTech and Hospital Albert Einstein.</p>
+            <div class="tags"><span>C++</span><span>Java</span><span>UFU</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧠</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">Sep 2024 — present</span>
+            <h3>AI Training Specialist · Outlier</h3>
+            <p>I started with language review and data annotation, moved into coding tasks and was selected for <strong>LATAM Coders</strong>. I evaluate AI-generated code for bug fixes, refactoring and feature development.</p>
+            <div class="tags"><span>Python · JavaScript</span><span>code review</span><span>rubrics &amp; test cases</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧭</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">Jan 2025 — present</span>
+            <h3>AI Task Designer · Stellar</h3>
+            <p>I create tasks and evaluation criteria for coding, reasoning and web browsing. I compare model responses and simulate work with browsers, files and development tools on Linux, Windows and macOS.</p>
+            <div class="tags"><span>web navigation</span><span>VMs multi-OS</span><span>model evaluation</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🏷️</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2025</span>
+            <h3>Alignerr · Oracle ONE</h3>
+            <p>At Alignerr, I annotated and reviewed text, images, audio and video in Labelbox. Alongside that work, I started the Data Science and AI track of Oracle Next Education.</p>
+            <div class="tags"><span>Labelbox</span><span>human-in-the-loop</span><span>Python · SQL</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item current">
+          <div class="tl-dot">⚡</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">Feb 2026 — present</span>
+            <h3>Fellow · Fleet</h3>
+            <p>I created tasks to evaluate how models select and combine API calls across multiple steps. I now work in <strong>quality assurance (QA)</strong>, reviewing tasks created by other contributors.</p>
+            <div class="tags"><span>function calling</span><span>QA</span><span>workflows</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section projects">
+      <div class="section-head">
+        <span class="mono idx">03</span>
+        <h2 class="split">Projects</h2>
+      </div>
+      <p class="section-intro reveal">Some personal projects and coursework from my studies. The first two are still in development.</p>
+
+      <div class="featured">
+        <article class="card card-lg tilt reveal" data-cursor="✦">
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="badge live">in development</span>
+            <span class="mono muted">private repo</span>
+          </div>
+          <div class="card-art art-agent" aria-hidden="true">
+            <pre class="mono"><span class="c">// custom agent loop</span>
+<span class="k">while</span> <span class="v">not</span> done:
+    resp = llm(messages, tools)
+    <span class="k">for</span> call <span class="k">in</span> resp.tool_calls:
+        result = run(call)   <span class="c"># ✓ human confirmation</span>
+    memory.save(result)</pre>
+          </div>
+          <h3>Notas Automatizadas</h3>
+          <p>I’m building an AI agent to help issue Brazilian invoices for services provided abroad. It looks up the dollar exchange rate, prepares the data and submits it using a digital certificate and human confirmation. The workflow, tools and memory were built without an agent framework.</p>
+          <div class="tags"><span>Python</span><span>Claude API</span><span>tool calling</span><span>XML-DSig</span><span>mTLS</span></div>
+        </article>
+
+        <article class="card card-lg tilt reveal" data-cursor="✦">
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="badge live">in development</span>
+            <span class="mono muted">private repo</span>
+          </div>
+          <div class="card-art art-trivia" aria-hidden="true">
+            <div class="wheel"><span>Civil</span><span>Crim.</span><span>Const.</span><span>Adm.</span><span>Other</span></div>
+          </div>
+          <h3>Magistrivia</h3>
+          <p>A quiz game for people preparing for judicial exams in Brazil. It includes matches against bots, a subject wheel and 467 active questions from ENAM, Brazil’s national judicial qualifying exam. Answers were checked against official answer keys, and the project includes a script to validate the question bank.</p>
+          <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>game design</span></div>
+        </article>
+      </div>
+
+      <div class="grid">
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/TelecomX2_Alura_JV" target="_blank" rel="noopener" data-cursor="open ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">📉</span>
+          <h3>Telecom X · Churn</h3>
+          <p>Machine learning models to estimate the risk of customer churn at a telecom company, including data preparation and handling class imbalance.</p>
+          <div class="tags"><span>scikit-learn</span><span>ML</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/TelecomXAlura" target="_blank" rel="noopener" data-cursor="open ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">📞</span>
+          <h3>Telecom360 · Retention</h3>
+          <p>An analysis of telecom customer data to explore which characteristics are associated with service cancellation.</p>
+          <div class="tags"><span>Pandas</span><span>Seaborn</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/ChalengeAluraPython" target="_blank" rel="noopener" data-cursor="open ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🏬</span>
+          <h3>Alura Store Analysis</h3>
+          <p>A comparison of four stores using revenue, shipping costs and customer reviews to recommend which store to sell.</p>
+          <div class="tags"><span>Python</span><span>EDA</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/IndiceAVL-Trab1" target="_blank" rel="noopener" data-cursor="open ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🌳</span>
+          <h3>AVL Word Index</h3>
+          <p>A word index built with an AVL tree. It supports prefix searches and identifies the most frequent word in a text.</p>
+          <div class="tags"><span>Python</span><span>data structures</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://calculadora-de-matrizes-quadradas.vercel.app/" target="_blank" rel="noopener" data-cursor="try ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🧮</span>
+          <h3>Matrix Calculator</h3>
+          <p>A web app for performing operations on square matrices, built for my Linear Algebra course.</p>
+          <div class="tags"><span>JavaScript</span><span>live demo</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/Jogo-da-Velha-1000Devs" target="_blank" rel="noopener" data-cursor="open ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">❌⭕</span>
+          <h3>Tic-Tac-Toe</h3>
+          <p>A Java game with matches against the computer, built as a team during the 1000DEVs hackathon.</p>
+          <div class="tags"><span>Java</span><span>hackathon</span></div>
+        </a>
+      </div>
+
+      <div class="playground reveal">
+        <span class="mono muted">other projects ·</span>
+        <a href="https://desafio-i-alura-amigo-secreto.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Secret Santa</a>
+        <a href="https://jogo-rho-lake.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Guess the Number</a>
+        <a href="https://prototipo-do-figma-projeto-alura.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Figma Prototype</a>
+        <a href="https://github.com/Jaovitorlm" target="_blank" rel="noopener" data-cursor="↗">all projects on GitHub →</a>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="section-head">
+        <span class="mono idx">04</span>
+        <h2 class="split">Skills</h2>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-group reveal">
+          <h3><span class="mono">01/</span> Artificial intelligence</h3>
+          <ul class="chips">
+            <li>Tool calling</li><li>Prompt engineering</li><li>Model evaluation</li><li>Quality assurance (QA)</li><li>Agent development</li><li>Web browsing</li><li>Multimodal annotation</li><li>Evaluation rubrics</li><li>AI-generated code review</li><li>Test cases</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">02/</span> Development</h3>
+          <ul class="chips">
+            <li>Python</li><li>Java</li><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>HTML &amp; CSS</li><li>Git</li><li>SQL</li><li>VS Code &amp; terminal</li><li>Linux · Windows · macOS</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">03/</span> Data</h3>
+          <ul class="chips">
+            <li>Pandas</li><li>NumPy</li><li>scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li><li>Labelbox</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">04/</span> Other skills</h3>
+          <ul class="chips">
+            <li>Information management</li><li>Process improvement</li><li>Agribusiness</li><li>Advanced English</li><li>Remote work</li><li>Communication</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="edu reveal">
+        <h3 class="mono muted">education</h3>
+        <ul>
+          <li><strong>Information Management</strong><span>UFU · 2024 — 2028</span></li>
+          <li><strong>Oracle Next Education</strong><span>Alura + Oracle · 2025 — 2026</span></li>
+          <li><strong>1000DEVs Program</strong><span>Mesttra · 2024 — 2025</span></li>
+          <li><strong>Programming Fundamentals (C++)</strong><span>Uberhub · 2024</span></li>
+          <li><strong>Agronomy</strong><span>IFTM · 2015 — 2021</span></li>
+          <li><strong>Advanced English</strong><span>CCAA · 5 years</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+      <p class="mono muted reveal">05 · contact</p>
+      <h2 class="contact-title reveal">Get in <em>touch</em></h2>
+      <p class="contact-intro reveal">If you’d like to talk about work or any of these projects, you can reach me using the email and links below.</p>
+      <a class="mail magnetic reveal" href="mailto:jvlima.1000@gmail.com" data-cursor="copy" id="mail">
+        jvlima.1000@gmail.com
+        <span class="mail-toast mono">copied ✓</span>
+      </a>
+      <div class="socials reveal">
+        <a href="https://www.linkedin.com/in/joaovitorlm/" target="_blank" rel="noopener" class="magnetic" data-cursor="↗">LinkedIn</a>
+        <a href="https://github.com/Jaovitorlm" target="_blank" rel="noopener" class="magnetic" data-cursor="↗">GitHub</a>
+        <a href="assets/Resume_U_Joao_Vitor.pdf" target="_blank" rel="noopener" class="magnetic" data-cursor="↓">Résumé</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 João Vitor Lima · Uberlândia, Brazil</span>
+    <button type="button" class="egg-hint" aria-pressed="false" aria-label="Fox">🦊</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
