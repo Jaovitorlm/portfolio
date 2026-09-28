@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Vitor Lima — AI Trainer & Dev</title>
+  <meta name="description" content="Portfólio de João Vitor Lima: AI Trainer, estudante de Gestão da Informação na UFU e agrônomo que trocou o campo pelo código." />
+  <meta name="theme-color" content="#0b0e0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" >jv<span>.</span></a>
+    <nav>
+      <a href="#sobre">sobre</a>
+      <a href="#trajetoria">trajetória</a>
+      <a href="#projetos">projetos</a>
+      <a href="#skills">skills</a>
+      <a href="#contato" class="nav-cta">contato</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow mono"><span class="dot"></span> disponível para estágio ou emprego em tecnologia</p>
+        <h1 class="hero-title">
+          <span class="line"><span>João Vitor</span></span>
+          <span class="line"><span><em>Lima</em> Magalhães</span></span>
+        </h1>
+        <p class="hero-role">
+          <span class="mono">&gt;</span>
+          <span class="role" id="role">AI Trainer</span><span class="caret">_</span>
+        </p>
+        <p class="hero-sub">Do campo ao código: agrônomo de formação, hoje treino e avalio modelos de IA e construo software em Uberlândia&nbsp;–&nbsp;MG.</p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary magnetic" data-cursor="ver">ver projetos</a>
+          <a href="#contato" class="btn btn-ghost magnetic" data-cursor="oi!">vamos conversar</a>
+        </div>
+      </div>
+      <p class="hero-hint mono">passe o mouse na plantação ↓</p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Tool calling</span><i>✦</i><span>Prompt engineering</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>C++</span><i>✦</i><span>Avaliação de LLMs</span><i>✦</i><span>Data Science</span><i>✦</i><span>Agentes de IA</span><i>✦</i><span>Quality Assurance</span><i>✦</i><span>React + TypeScript</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section about">
+      <div class="section-head">
+        <span class="mono idx">01</span>
+        <h2 class="split">Sobre mim</h2>
+      </div>
+      <div class="about-grid">
+        <div class="photo-wrap reveal" data-cursor="oi 👋">
+          <div class="photo-tilt">
+            <img src="assets/foto.png" alt="Foto de João Vitor sorrindo" />
+            <span class="sticker">🌱 → 🤖</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="lead reveal">Passei anos percorrendo fazendas pelo Brasil como <mark>engenheiro agrônomo</mark>. Hoje, a lavoura é outra: ensino modelos de IA a raciocinar melhor, usar ferramentas e navegar na web.</p>
+          <p class="reveal">Trabalho como freelancer em treinamento de IA para plataformas globais (Fleet, Outlier, Stellar e Alignerr), criando tarefas de <em>tool calling</em>, escrevendo prompts desafiadores, desenhando rubricas de avaliação, depurando código gerado por IA em busca de bugs e casos de borda e revisando a qualidade do que outros colaboradores entregam.</p>
+          <p class="reveal">Em paralelo, curso Gestão da Informação na UFU e construo projetos próprios, como um agente de IA feito do zero para emitir notas fiscais. Gosto de processos bem organizados, dados que contam histórias e código que resolve problema de verdade.</p>
+          <div class="stats">
+            <div class="stat reveal"><strong data-count="4">0</strong><span>plataformas de IA em que já atuei</span></div>
+            <div class="stat reveal"><strong data-count="2" data-suffix="+">0</strong><span>anos treinando modelos</span></div>
+            <div class="stat reveal"><strong data-count="13">0</strong><span>repositórios públicos</span></div>
+            <div class="stat reveal"><strong data-count="5">0</strong><span>estados percorridos em vistorias</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="section journey">
+      <div class="section-head">
+        <span class="mono idx">02</span>
+        <h2 class="split">Trajetória</h2>
+      </div>
+      <p class="section-intro reveal">Uma linha do tempo que começa na terra e termina (por enquanto) nos tokens.</p>
+
+      <div class="timeline">
+        <div class="timeline-line"><div class="timeline-fill"></div></div>
+
+        <article class="tl-item">
+          <div class="tl-dot">🌾</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2015 — 2021</span>
+            <h3>Agronomia · IFTM</h3>
+            <p>Graduação em Engenharia Agronômica. Onde aprendi método, paciência e a olhar dados de campo.</p>
+            <div class="tags"><span>formação</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🚜</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">ago 2021 — dez 2022</span>
+            <h3>Engenheiro Agrônomo · GIRA (Grupo Santander)</h3>
+            <p>Vistorias em fazendas no MT, MS, TO, MA e PA mitigando riscos em operações do agronegócio. Como agente comercial no Pará, prospectei negócios e fortaleci parcerias.</p>
+            <div class="tags"><span>gestão de processos</span><span>análise de dados</span><span>comercial</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧪</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2023 — 2024</span>
+            <h3>Sementes Tormenta · Setrata</h3>
+            <p>Trainee comercial na Sementes Tormenta, em Catanduvas&nbsp;–&nbsp;PR, e depois assistente de laboratório júnior na Setrata, em Uberlândia. Foi aí que o código começou a chamar mais alto que o campo.</p>
+            <div class="tags"><span>comercial</span><span>laboratório</span><span>agronegócio</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">💡</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2024</span>
+            <h3>A virada para a tecnologia</h3>
+            <p>Lógica de programação em C++ no Uberhub, início de Gestão da Informação na UFU e o programa <strong>1000DEVs</strong> (Mesttra · J&amp;J MedTech · Hospital Albert Einstein), focado em Java.</p>
+            <div class="tags"><span>C++</span><span>Java</span><span>UFU</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧠</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">set 2024 — atual</span>
+            <h3>AI Training Specialist · Outlier</h3>
+            <p>Comecei com revisão linguística e anotação, passei para Code Development e fui selecionado para o programa <strong>LATAM Coders</strong>. Crio e avalio tarefas de código, depuro respostas de IA atrás de erros e casos de borda e simulo cenários reais de desenvolvimento, como correção de bugs, refatoração e novas features.</p>
+            <div class="tags"><span>Python · JavaScript</span><span>code review</span><span>rubricas &amp; test cases</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🧭</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">jan 2025 — atual</span>
+            <h3>AI Task Designer · Stellar</h3>
+            <p>Desenho prompts e rubricas de avaliação para tarefas de código, raciocínio e navegação web, e ranqueio respostas de modelos. Trabalho em máquinas virtuais Linux, Windows e macOS com VS Code e terminal, simulando fluxos reais de usuários e devs no browser, em arquivos, planilhas e configurações do sistema.</p>
+            <div class="tags"><span>web navigation</span><span>VMs multi-OS</span><span>avaliação de modelos</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-dot">🏷️</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">2025</span>
+            <h3>Alignerr · Oracle ONE</h3>
+            <p>Anotação e revisão de dados multimodais (texto, imagem, áudio e vídeo) no Labelbox para pipelines human-in-the-loop. Em paralelo, a formação Oracle Next Education, com trilha de Data Science + IA.</p>
+            <div class="tags"><span>Labelbox</span><span>human-in-the-loop</span><span>Python · SQL</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item current">
+          <div class="tl-dot">⚡</div>
+          <div class="tl-card reveal">
+            <span class="tl-date mono">fev 2026 — atual</span>
+            <h3>Fellow · Fleet</h3>
+            <p>Criei tarefas de <em>tool calling</em> multietapas em que os modelos precisam selecionar, sequenciar e usar APIs corretamente. Hoje atuo em <strong>Quality Assurance</strong>, revisando as tarefas de outros colaboradores.</p>
+            <div class="tags"><span>function calling</span><span>QA</span><span>workflows</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section projects">
+      <div class="section-head">
+        <span class="mono idx">03</span>
+        <h2 class="split">Projetos</h2>
+      </div>
+      <p class="section-intro reveal">Do agente que emite nota fiscal sozinho ao jogo da velha do hackathon.</p>
+
+      <div class="featured">
+        <article class="card card-lg tilt reveal" data-cursor="✦">
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="badge live">em construção</span>
+            <span class="mono muted">repo privado</span>
+          </div>
+          <div class="card-art art-agent" aria-hidden="true">
+            <pre class="mono"><span class="c">// loop do agente, escrito à mão</span>
+<span class="k">while</span> <span class="v">not</span> done:
+    resp = llm(messages, tools)
+    <span class="k">for</span> call <span class="k">in</span> resp.tool_calls:
+        result = run(call)   <span class="c"># ✓ humano confirma</span>
+    memory.save(result)</pre>
+          </div>
+          <h3>Notas Automatizadas</h3>
+          <p>Agente de IA construído <strong>do zero</strong> (loop, tools e memória sem frameworks) que emite NFS-e de exportação de serviço. Converte USD→BRL pela cotação PTAX do Banco Central, monta o XML da DPS, assina com certificado digital (XML-DSig) e envia via mTLS para a API nacional.</p>
+          <div class="tags"><span>Python</span><span>Claude API</span><span>tool calling</span><span>XML-DSig</span><span>mTLS</span></div>
+        </article>
+
+        <article class="card card-lg tilt reveal" data-cursor="✦">
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="badge live">em construção</span>
+            <span class="mono muted">repo privado</span>
+          </div>
+          <div class="card-art art-trivia" aria-hidden="true">
+            <div class="wheel"><span>Civil</span><span>Penal</span><span>Const.</span><span>Adm.</span><span>Div.</span></div>
+          </div>
+          <h3>Magistrivia</h3>
+          <p>Jogo de trivia para quem estuda para concursos da magistratura: duelos contra bots, roleta de categorias jurídicas e um banco com 467 questões ativas, auditadas contra os gabaritos oficiais do ENAM por um script de validação.</p>
+          <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>game design</span></div>
+        </article>
+      </div>
+
+      <div class="grid">
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/TelecomX2_Alura_JV" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">📉</span>
+          <h3>Telecom X · Churn</h3>
+          <p>Modelos de classificação para prever quais clientes vão cancelar, com One-Hot Encoding, SMOTE e normalização.</p>
+          <div class="tags"><span>scikit-learn</span><span>ML</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/TelecomXAlura" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">📞</span>
+          <h3>Telecom360 · Retenção</h3>
+          <p>Análise exploratória do comportamento de clientes de uma operadora para entender padrões de evasão.</p>
+          <div class="tags"><span>Pandas</span><span>Seaborn</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/ChalengeAluraPython" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🏬</span>
+          <h3>Diagnóstico Alura Store</h3>
+          <p>Faturamento, frete, avaliações e categorias de quatro lojas para decidir qual delas vender.</p>
+          <div class="tags"><span>Python</span><span>EDA</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/IndiceAVL-Trab1" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🌳</span>
+          <h3>Índice Remissivo AVL</h3>
+          <p>Árvore AVL que se autobalanceia para indexar palavras de um texto, com busca por prefixo e palavra mais frequente.</p>
+          <div class="tags"><span>Python</span><span>estrutura de dados</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://calculadora-de-matrizes-quadradas.vercel.app/" target="_blank" rel="noopener" data-cursor="testar ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🧮</span>
+          <h3>Calculadora de Matrizes</h3>
+          <p>Operações com matrizes quadradas, feita para a disciplina de Álgebra Linear.</p>
+          <div class="tags"><span>JavaScript</span><span>ao vivo</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/Jogo-da-Velha-1000Devs" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">❌⭕</span>
+          <h3>Jogo da Velha</h3>
+          <p>Criado em equipe no hackathon do 1000DEVs, cada membro com uma parte do código. Você contra o computador.</p>
+          <div class="tags"><span>Java</span><span>hackathon</span></div>
+        </a>
+      </div>
+
+      <div class="playground reveal">
+        <span class="mono muted">playground ·</span>
+        <a href="https://desafio-i-alura-amigo-secreto.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Amigo Secreto</a>
+        <a href="https://jogo-rho-lake.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Número Secreto</a>
+        <a href="https://prototipo-do-figma-projeto-alura.vercel.app" target="_blank" rel="noopener" data-cursor="↗">Protótipo Figma</a>
+        <a href="https://github.com/Jaovitorlm" target="_blank" rel="noopener" data-cursor="↗">todos no GitHub →</a>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="section-head">
+        <span class="mono idx">04</span>
+        <h2 class="split">Skills</h2>
+      </div>
+      <div class="skill-groups">
+        <div class="skill-group reveal">
+          <h3><span class="mono">01/</span> IA &amp; LLMs</h3>
+          <ul class="chips">
+            <li>Tool calling</li><li>Prompt engineering</li><li>Avaliação de modelos</li><li>Quality assurance</li><li>Agentes do zero</li><li>Web navigation tasks</li><li>Anotação multimodal</li><li>Human-in-the-loop</li><li>Rubricas de avaliação</li><li>Debug de código de IA</li><li>Test cases &amp; edge cases</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">02/</span> Código</h3>
+          <ul class="chips">
+            <li>Python</li><li>Java</li><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>HTML &amp; CSS</li><li>Git</li><li>SQL</li><li>VS Code &amp; terminal</li><li>Linux · Windows · macOS</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">03/</span> Dados</h3>
+          <ul class="chips">
+            <li>Pandas</li><li>NumPy</li><li>scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li><li>Labelbox</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3><span class="mono">04/</span> Além do código</h3>
+          <ul class="chips">
+            <li>Gestão da informação</li><li>Otimização de processos</li><li>Agronegócio</li><li>Inglês avançado</li><li>Trabalho remoto</li><li>Comunicação</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="edu reveal">
+        <h3 class="mono muted">formação</h3>
+        <ul>
+          <li><strong>Gestão da Informação</strong><span>UFU · 2024 — 2028</span></li>
+          <li><strong>Oracle Next Education</strong><span>Alura + Oracle · 2025 — 2026</span></li>
+          <li><strong>Programa 1000DEVs</strong><span>Mesttra · 2024 — 2025</span></li>
+          <li><strong>Lógica de Programação (C++)</strong><span>Uberhub · 2024</span></li>
+          <li><strong>Agronomia</strong><span>IFTM · 2015 — 2021</span></li>
+          <li><strong>Inglês Avançado</strong><span>CCAA · 5 anos</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+      <p class="mono muted reveal">05 · contato</p>
+      <h2 class="contact-title reveal">Bora <em>plantar</em><br />algo juntos?</h2>
+      <a class="mail magnetic reveal" href="mailto:jvlima.1000@gmail.com" data-cursor="copiar" id="mail">
+        jvlima.1000@gmail.com
+        <span class="mail-toast mono">copiado ✓</span>
+      </a>
+      <div class="socials reveal">
+        <a href="https://www.linkedin.com/in/joaovitorlm/" target="_blank" rel="noopener" class="magnetic" data-cursor="↗">LinkedIn</a>
+        <a href="https://github.com/Jaovitorlm" target="_blank" rel="noopener" class="magnetic" data-cursor="↗">GitHub</a>
+        <a href="assets/curriculo-joao-vitor.pdf" target="_blank" rel="noopener" class="magnetic" data-cursor="↓">Currículo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 João Vitor Lima · Uberlândia, MG</span>
+    <span class="egg-hint">psiu: digite “cruzeiro” em qualquer lugar 🦊</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
