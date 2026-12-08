@@ -194,33 +194,32 @@
         <span class="mono idx">03</span>
         <h2 class="split">Projetos</h2>
       </div>
-      <p class="section-intro reveal">Alguns projetos pessoais e trabalhos que fiz durante os cursos e a faculdade. Os dois primeiros ainda estão em desenvolvimento.</p>
+      <p class="section-intro reveal">Projetos pessoais e trabalhos da faculdade e dos cursos. Os dois primeiros estão no ar, e o primeiro eu uso de verdade.</p>
 
       <div class="featured">
         <article class="card card-lg tilt reveal" data-cursor="✦">
           <div class="card-glow"></div>
           <div class="card-top">
-            <span class="badge live">em construção</span>
-            <span class="mono muted">repo privado</span>
+            <span class="badge live">em uso</span>
+            <a class="mono muted" href="https://github.com/Jaovitorlm/nfse-emissor" target="_blank" rel="noopener" data-cursor="abrir ↗">código ↗</a>
           </div>
           <div class="card-art art-agent" aria-hidden="true">
-            <pre class="mono"><span class="c">// loop do agente, escrito à mão</span>
-<span class="k">while</span> <span class="v">not</span> done:
-    resp = llm(messages, tools)
-    <span class="k">for</span> call <span class="k">in</span> resp.tool_calls:
-        result = run(call)   <span class="c"># ✓ humano confirma</span>
-    memory.save(result)</pre>
+            <pre class="mono"><span class="c">// do recebimento à nota autorizada</span>
+dps = montar_dps(cliente, valor, ptax)
+validar_xsd(dps)              <span class="c"># v1.01 oficial</span>
+assinada = assinar(dps, pfx)  <span class="c"># XML-DSig</span>
+nfse = enviar(assinada)       <span class="c"># mTLS ✓</span></pre>
           </div>
-          <h3>Notas Automatizadas</h3>
-          <p>Estou desenvolvendo um agente de IA para ajudar na emissão de notas fiscais de serviços de exportação. Ele consulta a cotação do dólar, prepara os dados e faz o envio com certificado digital e confirmação humana. O controle das etapas, as ferramentas e a memória foram feitos sem um framework de agentes.</p>
-          <div class="tags"><span>Python</span><span>Claude API</span><span>tool calling</span><span>XML-DSig</span><span>mTLS</span></div>
+          <h3>Emissor de NFS-e</h3>
+          <p>Sistema que uso para emitir as notas fiscais dos meus serviços para empresas no exterior. Ele monta e valida o XML no padrão nacional, converte o dólar pela PTAX do Banco Central, assina com o certificado e-CNPJ e envia por mTLS à API da NFS-e. Também testei um agente de IA com tool calling, escrito sem framework, mas um formulário simples ficou mais rápido no dia a dia.</p>
+          <div class="tags"><span>FastAPI</span><span>Next.js</span><span>Postgres</span><span>XML-DSig</span><span>mTLS</span><span>tool calling</span></div>
         </article>
 
         <article class="card card-lg tilt reveal" data-cursor="✦">
           <div class="card-glow"></div>
           <div class="card-top">
-            <span class="badge live">em construção</span>
-            <span class="mono muted">repo privado</span>
+            <a class="badge live" href="https://projetomagistrivia.vercel.app" target="_blank" rel="noopener" data-cursor="jogar ↗">jogar ↗</a>
+            <a class="mono muted" href="https://github.com/Jaovitorlm/ProjetoMagistrivia" target="_blank" rel="noopener" data-cursor="abrir ↗">código ↗</a>
           </div>
           <div class="card-art art-trivia" aria-hidden="true">
             <div class="wheel"><span>Civil</span><span>Penal</span><span>Const.</span><span>Adm.</span><span>Div.</span></div>
@@ -232,6 +231,31 @@
       </div>
 
       <div class="grid">
+        <article class="card tilt reveal" data-cursor="✦">
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <a class="badge live" href="https://uaipoly.onrender.com" target="_blank" rel="noopener" data-cursor="jogar ↗">jogar ↗</a>
+            <a class="mono muted" href="https://github.com/Jaovitorlm/ProjetoGame" target="_blank" rel="noopener" data-cursor="abrir ↗">código ↗</a>
+          </div>
+          <span class="card-emoji">🎲</span>
+          <h3>Banco Imobiliário Uberlândia</h3>
+          <p>Jogo de tabuleiro ambientado em Uberlândia para jogar pelo celular, online ou no Wi-Fi de casa. Salas com código ou QR code, bots e peões gerados a partir de fotos.</p>
+          <div class="tags"><span>TypeScript</span><span>Socket.IO</span><span>multiplayer</span></div>
+        </article>
+        <a class="card tilt reveal" href="https://smartsub-mu.vercel.app" target="_blank" rel="noopener" data-cursor="testar ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">💳</span>
+          <h3>SmartSub</h3>
+          <p>PWA de gestão de assinaturas feito em grupo na UFU: lê a fatura do cartão no próprio aparelho, mostra o gasto mensal e avisa antes de cada renovação.</p>
+          <div class="tags"><span>TypeScript</span><span>PWA</span><span>ao vivo</span></div>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/Jaovitorlm/karaoke" target="_blank" rel="noopener" data-cursor="abrir ↗">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🎤</span>
+          <h3>Karaokê Local</h3>
+          <p>Busca a música no YouTube, separa voz e instrumental, sincroniza a letra e avalia a afinação de quem canta, tudo rodando no próprio PC.</p>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>áudio</span></div>
+        </a>
         <a class="card tilt reveal" href="https://github.com/Jaovitorlm/TelecomX2_Alura_JV" target="_blank" rel="noopener" data-cursor="abrir ↗">
           <div class="card-glow"></div>
           <span class="card-emoji">📉</span>
